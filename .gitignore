@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+
+# Environments
+venv/
+.venv/
+env/
+
+# Dataset (do NOT commit)
+DRIVE/
+
+# Weights / checkpoints (do NOT commit)
+*.pth
+*.pt
+*.ckpt
+save_weights/
+multi_train/
+
+# Logs / results
+results*.txt
+runs/
